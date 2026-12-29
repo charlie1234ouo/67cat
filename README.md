@@ -1,14 +1,15 @@
-# Taipei 101 Fireworks / 台北101煙火
+[README-cat2027.md](https://github.com/user-attachments/files/36965753/README-cat2027.md)
+# Cat Swapping the Year / 貓咪換年份
 
 ![preview](preview.png)
 
-I wanted a New Year's Eve video of Taipei 101 with fireworks, so I made one.
-The tower and the fireworks are not drawn images — every bit of them is made of characters from the code itself.
+You know that crying cat meme that swaps 2026 for 2027? I wanted my own version, so I made one.
+The cat and the numbers are not images — they're all built from characters of the code. Both paws bounce four times, 2 seconds total, and it settles on 2027.
 
-跨年想做一支101放煙火的影片，就自己寫了這個。
-畫面裡的101跟煙火不是畫出來的圖，全部都是程式碼的字元拼出來的。
+就是那隻哭哭貓把2026換成2027的梗圖，我想自己做一支，就寫了這個。
+貓跟數字都不是圖片，是程式碼的字元拼出來的。兩隻手交替彈四下，2 秒，最後停在 2027。
 
-15 seconds, 1080×1920, silent. / 15 秒，1080×1920，無聲。
+2 seconds, 1080×1920, silent. / 2 秒，1080×1920，無聲。
 
 ## How to run / 怎麼跑
 
@@ -34,11 +35,11 @@ If you prefer the terminal: / 想自己打指令的話：
 winget install --id=astral-sh.uv -e
 uv venv --python 3.12
 uv pip install -r requirements.txt
-uv run render.py taipei101
+uv run render.py cat2027
 ```
 
-The video lands at `out\formflux_taipei101.mp4`.
-影片會出現在 `out\formflux_taipei101.mp4`。
+The video lands at `out\formflux_cat2027.mp4`.
+影片會出現在 `out\formflux_cat2027.mp4`。
 
 ## VS Code panel version / VS Code 面板版
 
@@ -47,16 +48,16 @@ The version with the code panel at the bottom needs ffmpeg:
 
 ```powershell
 winget install --id=Gyan.FFmpeg -e
-uv run python make_taipei101_ig.py
+uv run python make_cat2027_vscode.py
 ```
 
-The panel scrolls through the real code while the tower lights up and the fireworks go off.
-面板捲的是真實程式碼，跟著101亮燈、放煙火的階段走。
+The panel scrolls through the real code while the cat bounces the numbers.
+面板捲的是真實程式碼，跟著貓彈數字的節奏走。
 
 ## Tweak it / 改改看
 
-Want different colors or bigger fireworks? Change the numbers in `episodes/taipei101.py` and run it again. That's how I did it — change a number, look at the picture.
+Want a different cat or a faster bounce? Change the numbers in `episodes/cat2027.py` and run it again.
 
-想換顏色或煙火大一點，改 `episodes/taipei101.py` 裡的數字再跑一次就好。我也是這樣邊改邊看的。
+想改貓的樣子或彈的節奏，改 `episodes/cat2027.py` 裡的數字再跑一次就好。
 
-<sub>Engine: formflux by Sxnjiq, MIT License. The Taipei 101 episode is mine. / 引擎 formflux by Sxnjiq，MIT 授權。101 這支是我寫的。</sub>
+<sub>Engine: formflux by Sxnjiq, MIT License. The cat episode is mine. / 引擎 formflux by Sxnjiq，MIT 授權。貓這支是我寫的。</sub>
