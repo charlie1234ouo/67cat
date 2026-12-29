@@ -1,7 +1,7 @@
 [README-cat2027.md](https://github.com/user-attachments/files/36965753/README-cat2027.md)
 # Cat Swapping the Year / 貓咪換年份
 
-![preview](preview.png)
+
 
 You know that crying cat meme that swaps 2026 for 2027? I wanted my own version, so I made one.
 The cat and the numbers are not images — they're all built from characters of the code. Both paws bounce four times, 2 seconds total, and it settles on 2027.
